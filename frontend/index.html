@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelEase | Your Journey Begins Here</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="contact-info">
+                <span><i class="fas fa-phone-alt"></i> +1 (800) 123-4567</span>
+                <span><i class="fas fa-envelope"></i> support@travelease.com</span>
+            </div>
+            <div class="user-actions">
+                <a href="login.html"><i class="fas fa-user"></i> Sign In</a>
+                <a href="register.html"><i class="fas fa-user-plus"></i> Register</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Header & Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-plane-departure"></i>
+                <h1>TravelEase</h1>
+            </div> 
+            
+            <!-- Desktop Navigation -->
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="hotels.html">Hotels & Homes</a></li>
+                <li><a href="flights.html">Flights</a></li>
+                <li><a href="trains.html">Trains</a></li>
+                <li><a href="car-services.html">Car Services</a></li>
+                <li><a href="tours.html">Attractions & Tours</a></li>
+                <li><a href="packages.html">Flight + Hotel</a></li>
+            </ul>
+            
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <!-- Mobile Navigation -->
+            <div class="mobile-nav" id="mobileNav">
+                <ul class="mobile-nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="hotels.html">Hotels & Homes</a></li>
+                    <li><a href="flights.html">Flights</a></li>
+                    <li><a href="trains.html">Trains</a></li>
+                    <li><a href="car-services.html">Car Services</a></li>
+                    <li><a href="tours.html">Attractions & Tours</a></li>
+                    <li><a href="packages.html">Flight + Hotel</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Discover Your Next Adventure</h2>
+            <p>Book flights, hotels, trains, and experiences all in one place. Get the best deals for your perfect trip.</p>
+        </div>
+    </section>
+    
+    <!-- Booking Widget -->
+    <section class="booking-widget">
+        <div class="widget-tabs">
+            <button class="tab-btn active">Flights</button>
+            <button class="tab-btn">Hotels</button>
+            <button class="tab-btn">Flight + Hotel</button>
+            <button class="tab-btn">Trains</button>
+            <button class="tab-btn">Car Rental</button>
+        </div>
+        
+        <div class="booking-form">
+            <div class="form-group">
+                <label for="trip-type">Trip Type</label>
+                <select class="form-control" id="trip-type">
+                    <option>Round-trip</option>
+                    <option>One-way</option>
+                    <option>Multi-city</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="from">Leaving from</label>
+                <input type="text" class="form-control" id="from" placeholder="City or airport">
+            </div>
+            
+            <div class="form-group">
+                <label for="to">Going to</label>
+                <input type="text" class="form-control" id="to" placeholder="City or airport">
+            </div>
+            
+            <div class="form-group">
+                <label for="departure">Departure</label>
+                <input type="date" class="form-control" id="departure" value="2023-11-15">
+            </div>
+            
+            <div class="form-group">
+                <label for="return">Return</label>
+                <input type="date" class="form-control" id="return" value="2023-11-22">
+            </div>
+            
+            <div class="form-group">
+                <label for="passengers">Passengers</label>
+                <select class="form-control" id="passengers">
+                    <option>1 adult - Economy</option>
+                    <option>2 adults - Economy</option>
+                    <option>1 adult - Business</option>
+                    <option>2 adults - Business</option>
+                    <option>Family (2 adults, 2 children)</option>
+                </select>
+            </div>
+            
+            <button class="search-btn">
+                <i class="fas fa-search"></i> Search
+            </button>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="services">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>We provide a wide range of travel services to make your journey comfortable and memorable</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-hotel"></i>
+                </div>
+                <h3>Hotels & Homes</h3>
+                <p>Find the perfect accommodation for your stay, from luxury hotels to cozy homes.</p>
+                <a href="hotels.html" class="service-link">Explore <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-plane"></i>
+                </div>
+                <h3>Flights</h3>
+                <p>Book domestic and international flights with the best prices and flexible options.</p>
+                <a href="flights.html" class="service-link">Explore <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-train"></i>
+                </div>
+                <h3>Trains</h3>
+                <p>Reserve train tickets for scenic journeys and convenient intercity travel.</p>
+                <a href="trains.html" class="service-link">Explore <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-car"></i>
+                </div>
+                <h3>Car Services</h3>
+                <p>Rent a car for your trip or book airport transfers for hassle-free travel.</p>
+                <a href="car-services.html" class="service-link">Explore <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Popular Destinations -->
+    <section class="destinations">
+        <div class="section-title">
+            <h2>Popular Destinations</h2>
+            <p>Discover the most sought-after travel destinations around the world</p>
+        </div>
+        
+        <div class="destinations-grid">
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Paris">
+                <div class="destination-info">
+                    <h3>Paris, France</h3>
+                    <p>From $499</p>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Tokyo">
+                <div class="destination-info">
+                    <h3>Tokyo, Japan</h3>
+                    <p>From $899</p>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1534008897995-27a23e859048?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="New York">
+                <div class="destination-info">
+                    <h3>New York, USA</h3>
+                    <p>From $699</p>
+                </div>
+            </div>
+            
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80" alt="Bali">
+                <div class="destination-info">
+                    <h3>Bali, Indonesia</h3>
+                    <p>From $599</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>TravelEase</h3>
+                <p>Your trusted partner for all travel needs. We provide the best deals on flights, hotels, and vacation packages worldwide.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="blog.html">Travel Blog</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="flights.html">Flights Booking</a></li>
+                    <li><a href="hotels.html">Hotel Reservation</a></li>
+                    <li><a href="trains.html">Train Tickets</a></li>
+                    <li><a href="car-services.html">Car Rentals</a></li>
+                    <li><a href="tours.html">Tour Packages</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Contact Info</h3>
+                <ul class="footer-links">
+                    <li><i class="fas fa-map-marker-alt"></i> 123 Travel Street, City, Country</li>
+                    <li><i class="fas fa-phone"></i> +1 (800) 123-4567</li>
+                    <li><i class="fas fa-envelope"></i> info@travelease.com</li>
+                    <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; 2023 TravelEase. All rights reserved. | Privacy Policy | Terms & Conditions</p>
+        </div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

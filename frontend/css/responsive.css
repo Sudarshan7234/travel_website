@@ -1,0 +1,206 @@
+/* responsive.css - Responsive Styles for TravelEase Website */
+
+/* Tablet Styles (max-width: 992px) */
+@media (max-width: 992px) {
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+    
+    .nav-links {
+        display: none;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .navbar {
+        position: relative;
+    }
+    
+    .booking-widget {
+        margin: -50px 20px 50px;
+    }
+}
+
+/* Small Tablet Styles (max-width: 768px) */
+@media (max-width: 768px) {
+    .hero {
+        padding: 70px 20px;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .booking-widget {
+        margin: -30px 15px 50px;
+        padding: 20px;
+    }
+    
+    .widget-tabs {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .tab-btn {
+        flex: 1;
+        min-width: 120px;
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .section-title p {
+        font-size: 1rem;
+    }
+    
+    .services-grid,
+    .destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .service-card {
+        padding: 20px;
+    }
+    
+    .destination-card {
+        height: 250px;
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+/* Mobile Styles (max-width: 576px) */
+@media (max-width: 576px) {
+    .top-bar-content {
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+    }
+    
+    .contact-info span {
+        margin-right: 10px;
+        display: block;
+        margin-bottom: 5px;
+    }
+    
+    .user-actions a {
+        margin: 0 8px;
+    }
+    
+    .hero {
+        padding: 50px 15px;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .booking-form {
+        grid-template-columns: 1fr;
+    }
+    
+    .search-btn {
+        padding: 12px 20px;
+        font-size: 1rem;
+    }
+    
+    .services-grid,
+    .destinations-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .service-card {
+        padding: 25px 20px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .footer-column {
+        text-align: center;
+    }
+    
+    .footer-column h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* Large Mobile Styles (max-width: 480px) */
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 1.5rem;
+    }
+    
+    .logo i {
+        font-size: 1.7rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+    
+    .widget-tabs {
+        justify-content: space-between;
+    }
+    
+    .tab-btn {
+        min-width: auto;
+        flex: none;
+        width: calc(20% - 5px);
+        padding: 8px 5px;
+        font-size: 0.8rem;
+    }
+    
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+    
+    .service-icon {
+        font-size: 2rem;
+    }
+    
+    .service-card h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Small Mobile Styles (max-width: 360px) */
+@media (max-width: 360px) {
+    .logo h1 {
+        font-size: 1.3rem;
+    }
+    
+    .hero h2 {
+        font-size: 1.4rem;
+    }
+    
+    .tab-btn {
+        font-size: 0.75rem;
+        padding: 6px 3px;
+    }
+    
+    .form-control {
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+}
